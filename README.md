@@ -37,7 +37,7 @@
 
 ### Programming Languages
 <p>
-<img src="https://skillicons.dev/icons?i=python,java,js,mysql" />
+<img src="https://skillicons.dev/icons?i=python,java,js,mysql,c,aws" />
 </p>
 
 ### AI / ML & Data Science
@@ -46,9 +46,11 @@
 <img src="https://img.shields.io/badge/Deep%20Learning-412991?style=for-the-badge&logo=tensorflow&logoColor=white" />
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=NLP&logoColor=white" />
 <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+ <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=LLM&logoColor=black" />
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=RNN&logoColor=white" />
 </p>
 
 ### Cloud & Web Development
@@ -58,7 +60,7 @@
 
 ### Development Tools
 <p>
-<img src="https://skillicons.dev/icons?i=vscode,jupyter,mysql,linux,postman" />
+<img src="https://skillicons.dev/icons?i=vscode,jupyter,git,mysql,linux,postman" />
 </p>
 
 ---
